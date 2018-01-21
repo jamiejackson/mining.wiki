@@ -23,7 +23,7 @@ sudo apt-get uninstall nvidia-3*
 
 ```sh
 # NVIDIA drivers from graphics-drivers PPA
-sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo add-apt-repository -y ppa:graphics-drivers/ppa
 apt-get update
 apt-get -y install nvidia-390-dev nvidia-opencl-icd-390
 ```
