@@ -46,6 +46,7 @@ Get card IDs:
 
 ```sh
 lspci | grep "VGA compatible controller: NVIDIA"
+```
 
 Example config
 
